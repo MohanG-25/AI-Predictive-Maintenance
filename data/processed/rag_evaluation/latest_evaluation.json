@@ -1,0 +1,90 @@
+{
+    "evaluation_timestamp": "2026-12-02T14:10:26.756945+00:00",
+    "top_k": 3,
+    "total_test_cases": 5,
+    "metrics": {
+        "precision_at_k": 0.5333,
+        "recall_at_k": 1.0,
+        "mean_reciprocal_rank": 1.0
+    },
+    "individual_results": [
+        {
+            "test_case": 1,
+            "question": "What are the possible causes of high motor temperature?",
+            "relevant_sources": [
+                "motor_maintenance.md",
+                "temperature_maintenance.md",
+                "bearing_maintenance.md"
+            ],
+            "retrieved_sources": [
+                "motor_maintenance.md",
+                "temperature_maintenance.md",
+                "bearing_maintenance.md"
+            ],
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "test_case": 2,
+            "question": "What should be inspected when motor cooling is insufficient?",
+            "relevant_sources": [
+                "motor_maintenance.md",
+                "temperature_maintenance.md"
+            ],
+            "retrieved_sources": [
+                "motor_maintenance.md",
+                "temperature_maintenance.md",
+                "bearing_maintenance.md"
+            ],
+            "precision_at_k": 0.6667,
+            "recall_at_k": 1.0,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "test_case": 3,
+            "question": "What are the common causes of bearing failure?",
+            "relevant_sources": [
+                "bearing_maintenance.md"
+            ],
+            "retrieved_sources": [
+                "bearing_maintenance.md",
+                "motor_maintenance.md",
+                "temperature_maintenance.md"
+            ],
+            "precision_at_k": 0.3333,
+            "recall_at_k": 1.0,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "test_case": 4,
+            "question": "What can cause abnormal rotational speed?",
+            "relevant_sources": [
+                "motor_maintenance.md"
+            ],
+            "retrieved_sources": [
+                "motor_maintenance.md",
+                "bearing_maintenance.md",
+                "temperature_maintenance.md"
+            ],
+            "precision_at_k": 0.3333,
+            "recall_at_k": 1.0,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "test_case": 5,
+            "question": "How should abnormal air and process temperatures be monitored?",
+            "relevant_sources": [
+                "temperature_maintenance.md"
+            ],
+            "retrieved_sources": [
+                "temperature_maintenance.md",
+                "motor_maintenance.md",
+                "bearing_maintenance.md"
+            ],
+            "precision_at_k": 0.3333,
+            "recall_at_k": 1.0,
+            "reciprocal_rank": 1.0
+        }
+    ]
+}

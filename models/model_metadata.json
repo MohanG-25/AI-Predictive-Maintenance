@@ -1,0 +1,13 @@
+{
+    "best_model": "XGBoost",
+    "selection_metric": "F1 Score",
+    "feature_columns": [
+        "Type",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]"
+    ],
+    "target_column": "Machine failure"
+}

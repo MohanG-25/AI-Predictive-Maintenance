@@ -1,0 +1,84 @@
+{
+    "total_test_cases": 5,
+    "successful_test_cases": 5,
+    "failed_test_cases": 0,
+    "metrics": {
+        "average_faithfulness": 5.0,
+        "average_answer_relevance": 5.0,
+        "average_citation_coverage": 0.7276
+    },
+    "individual_results": [
+        {
+            "test_case": 1,
+            "question": "What are the possible causes of high motor temperature?",
+            "answer": "### Possible Causes\nPossible causes of high motor temperature include:\n*   Overloading [1] or excessive operating load [2].\n*   Insufficient cooling or cooling system problems [1], [2].\n*   Blocked ventilation [1], [2].\n*   Bearing friction [1].\n*   Electrical faults [1].\n*   Environmental temperature changes [2].\n*   Sensor malfunction [2].\n\n### Recommended Inspection Steps\nTo address high motor temperature, the following inspections are recommended:\n*   Check cooling airflow [1] and inspect cooling systems [2].\n*   Inspect ventilation openings [1] and check for blockages [2].\n*   Review motor load conditions [1].\n*   Check bearing condition [1].\n*   Compare air and process temperature readings [2].\n*   Review historical temperature trends [2].\n*   Verify sensor readings [2].\n*   Compare temperature readings with manufacturer-defined operating limits [1], [2].\n\n### Important Limitations\n*   This is a decision-support system and not an autonomous safety controller.\n*   Specific temperature limits are determined by the manufacturer; this information is unavailable within the provided documents [1], [2].\n\n### Sources\n*   [1]: motor_maintenance.md\n*   [2]: temperature_maintenance.md",
+            "faithfulness": {
+                "score": 5,
+                "reason": "All claims regarding causes and inspection steps are directly supported by the provided context documents [1] and [2]. The limitations mentioned are neutral meta-statements that do not contradict the context."
+            },
+            "answer_relevance": {
+                "score": 5,
+                "reason": "The answer directly addresses the user's question by synthesizing the possible causes of high motor temperature from the provided sources and includes relevant recommended inspection steps."
+            },
+            "citation_coverage": 1.0
+        },
+        {
+            "test_case": 2,
+            "question": "What should be inspected when motor cooling is insufficient?",
+            "answer": "When motor cooling is insufficient, the following information applies based on the provided maintenance documents:\n\n### 1. Possible Causes\n*   **Blocked or restricted ventilation:** Obstructions in ventilation paths can impede airflow [1, 2].\n*   **Cooling system malfunctions:** Issues within the cooling system can prevent proper temperature regulation [2].\n*   **Overloading:** Excessive operating loads can generate heat beyond the cooling system's capacity [1, 2].\n*   **Environmental factors:** Changes in ambient air temperature can affect the efficiency of the cooling process [2].\n\n### 2. Recommended Inspection Steps\n*   **Check airflow and ventilation:** Inspect cooling airflow and ensure ventilation openings are free of blockages [1].\n*   **Inspect cooling systems:** Perform a physical inspection of the cooling systems [2].\n*   **Review load conditions:** Assess the motor load to determine if it is contributing to heat generation [1, 2].\n*   **Analyze temperature data:** Compare air and process temperature readings and review historical temperature trends to identify abnormalities [2].\n*   **Verify sensors:** Ensure that temperature sensor readings are accurate to rule out sensor malfunction [2].\n*   **Verify limits:** Always compare temperature readings against manufacturer-defined operating limits [2].\n\n### 3. Important Limitations\n*   The provided documents do not define specific temperature values or thresholds; these must be sourced from the equipment manufacturer [1, 2].\n*   This response is a decision-support tool and does not function as an autonomous safety controller.\n*   The lists of possible causes are potential factors and should not be interpreted as confirmed faults.\n\n### 4. Sources\n*   [1] motor_maintenance.md\n*   [2] temperature_maintenance.md",
+            "faithfulness": {
+                "score": 5,
+                "reason": "All information provided in the answer is derived directly from the supplied context. The distinction between causes and inspection steps is accurately reflected in the source documents [1] and [2]."
+            },
+            "answer_relevance": {
+                "score": 5,
+                "reason": "The answer directly addresses the user's question by listing the specific inspection steps recommended by the provided manuals when motor cooling is insufficient, while also providing context on potential causes."
+            },
+            "citation_coverage": 0.5
+        },
+        {
+            "test_case": 3,
+            "question": "What are the common causes of bearing failure?",
+            "answer": "Based on the provided maintenance documents, here is the information regarding bearing failure:\n\n### 1. Possible Causes\nCommon factors that may lead to bearing failure include:\n* Insufficient lubrication [1]\n* Excessive mechanical load [1]\n* Contamination [1]\n* Misalignment [1]\n* Improper installation [1]\n* Bearing friction, which may also contribute to high motor temperatures [2]\n\n### 2. Recommended Inspection Steps\nTo address bearing condition and potential failure, the following inspections are recommended:\n* Inspect the lubrication condition [1]\n* Check shaft alignment [1]\n* Review vibration readings [1]\n* Inspect for contamination [1]\n* Check bearing condition as part of motor maintenance [2]\n* Follow the manufacturer's replacement guidelines [1]\n\n### 3. Important Limitations\n* The documents provide a list of common indicators for bearing failure, such as increased vibration, abnormal operating temperature, unusual noise, increased friction, and lubrication problems, but these are not confirmed faults [1].\n* This is a decision-support system and not an autonomous safety controller.\n* Specific temperature limits for bearings are not provided in the supplied documentation; maintenance personnel must consult manufacturer-defined limits [3].\n\n### 4. Sources\n* [1] bearing_maintenance.md\n* [2] motor_maintenance.md\n* [3] temperature_maintenance.md",
+            "faithfulness": {
+                "score": 5,
+                "reason": "All claims made in the answer are directly supported by the provided source documents. The distinction between causes, indicators, and recommended inspections is accurately maintained."
+            },
+            "answer_relevance": {
+                "score": 5,
+                "reason": "The answer directly addresses the user's question about common causes of bearing failure while also providing helpful context regarding inspection and indicators as found in the provided documentation."
+            },
+            "citation_coverage": 0.6667
+        },
+        {
+            "test_case": 4,
+            "question": "What can cause abnormal rotational speed?",
+            "answer": "### Causes of Abnormal Rotational Speed\n\n#### Possible Causes\n*   Variable frequency drive issues [1].\n*   Mechanical load changes [1].\n*   Motor control problems [1].\n\n#### Recommended Inspection Steps\n*   Review speed measurements [1].\n*   Inspect drive configuration [1].\n*   Check mechanical load [1].\n\n#### Important Limitations\n*   This is a decision-support system, not an autonomous safety controller.\n*   Information regarding specific threshold values or diagnostic procedures beyond those listed in the provided documents is unavailable.\n*   The provided documents do not define the specific range of rotational speeds that constitute an \"abnormal\" condition.\n*   The causes and inspections provided are to be used as guidance and do not represent confirmed faults.\n\n#### Sources\n*   [1] motor_maintenance.md",
+            "faithfulness": {
+                "score": 5,
+                "reason": "All factual claims regarding the causes of abnormal rotational speed and the recommended inspection steps are directly supported by Source [1]. The limitations listed are meta-disclaimers and do not misrepresent the source text."
+            },
+            "answer_relevance": {
+                "score": 5,
+                "reason": "The answer directly addresses the user's question by listing the causes provided in the context and including the recommended inspection steps, providing a complete and helpful response."
+            },
+            "citation_coverage": 0.5714
+        },
+        {
+            "test_case": 5,
+            "question": "How should abnormal air and process temperatures be monitored?",
+            "answer": "To monitor abnormal air and process temperatures in industrial equipment, please refer to the following maintenance guidance.\n\n### Possible Causes\nAbnormal temperature conditions may be caused by the following factors:\n*   Cooling system problems [1].\n*   Excessive operating load [1].\n*   Environmental temperature changes [1].\n*   Blocked ventilation [1].\n*   Sensor malfunction [1].\n\n### Recommended Inspection Steps\nTo investigate abnormal air and process temperatures, perform the following inspections:\n*   Compare air and process temperature readings to identify discrepancies [1].\n*   Review historical temperature trends to determine if the condition is persistent or sudden [1].\n*   Inspect the cooling systems for proper functionality [1].\n*   Verify the accuracy of the sensor readings [1].\n*   Follow all manufacturer-defined operating limits for the equipment [1].\n\n### Important Limitations\n*   This is a decision-support system and not an autonomous safety controller.\n*   The provided documentation does not specify numerical manufacturer-defined temperature limits; these must be obtained directly from the equipment manufacturer [1].\n\n### Sources\n*   [1]: temperature_maintenance.md",
+            "faithfulness": {
+                "score": 5,
+                "reason": "All claims in the generated answer are directly supported by Source [1]. The inclusion of a disclaimer about the system being a decision-support tool and the lack of specific numerical limits is also consistent with the provided context, which mentions that limits are manufacturer-defined."
+            },
+            "answer_relevance": {
+                "score": 5,
+                "reason": "The answer directly addresses the user's question by providing a clear, structured list of causes and inspection steps for monitoring abnormal air and process temperatures as detailed in the retrieved context."
+            },
+            "citation_coverage": 0.9
+        }
+    ],
+    "failed_cases": [],
+    "evaluation_timestamp": "2026-12-03T05:51:31.273392+00:00"
+}

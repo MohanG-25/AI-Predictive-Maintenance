@@ -1,0 +1,38 @@
+# .venv/
+# .env
+# __pycache__/
+# .ipynb_checkpoints/
+# vector_store/
+# *.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.vscode/
+
+# Generated files
+*.log
+
+
+# ChromaDB generated vector stores
+vector_store/
+vector_store_chroma_backup/
+
+# SQLite databases
+*.sqlite
+*.sqlite3
+
+# Local application databases
+*.db
