@@ -1,13 +1,56 @@
+
+import os
+from pathlib import Path
+
+import streamlit as st
+import pandas as pd
+from dotenv import load_dotenv
+
+# Load local .env credentials
+load_dotenv()
+
+# Load Streamlit Cloud Secrets, when available
+try:
+    if st.secrets.get("GEMINI_API_KEY"):
+        os.environ["GEMINI_API_KEY"] = st.secrets["GEMINI_API_KEY"]
+
+    if st.secrets.get("GOOGLE_API_KEY"):
+        os.environ["GOOGLE_API_KEY"] = st.secrets["GOOGLE_API_KEY"]
+
+except Exception:
+    # Local development can use the .env file
+    pass
+
+# Import project modules only after credentials are loaded
 from src.rag.citation_validator import validate_rag_citations
 from src.rag.rag_pipeline import generate_rag_answer
-import streamlit as st
-
 from src.agents.assistant import run_assistant
 from src.agents.memory import memory
 
-import pandas as pd
-from pathlib import Path
 
+
+@st.cache_resource
+def initialize_vector_store():
+
+    from src.rag.vector_store import (
+        build_vector_store,
+        get_collection
+    )
+
+    try:
+        collection = get_collection()
+
+        if collection.count() > 0:
+            print("Existing vector store loaded.")
+            return collection
+
+        print("Vector store is empty. Rebuilding...")
+        
+    except Exception as error:
+        print(f"Vector store not available: {error}")
+        print("Building a new vector store...")
+
+    return build_vector_store()
 
 
 
@@ -36,6 +79,14 @@ st.set_page_config(
     layout="wide"
 )
 
+
+try:
+    with st.spinner("Initializing maintenance knowledge base..."):
+        initialize_vector_store()
+
+except Exception as error:
+    st.error(f"Knowledge base initialization failed: {error}")
+    st.stop()
 
 # --------------------------------
 # CUSTOM STYLING

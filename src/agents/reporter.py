@@ -444,27 +444,73 @@ The findings below are limited to the supplied execution evidence.
 
 
     # Section 4 and 5: ML results
+    
+    # Section 4: ML Failure Prediction
     report += "## 4. ML Failure Prediction\n\n"
 
     if ml_results:
         for result in ml_results:
+            prediction = result.get("prediction", {})
+
             report += (
-                "The following failure prediction evidence was returned:\n\n"
-                f"```json\n{json.dumps(result, indent=2, default=str)}\n```\n\n"
+                f"- **Failure Status:** "
+                f"{prediction.get('failure_status', 'Not available')}\n"
             )
+
+            probability = prediction.get(
+                "failure_probability_percentage"
+            )
+
+            if probability is not None:
+                report += (
+                    f"- **Failure Probability:** {probability}%\n"
+                )
+            else:
+                report += (
+                    "- **Failure Probability:** Not available\n"
+                )
+
+        report += "\n"
     else:
         report += "Failure prediction was not performed.\n\n"
 
+
+    # Section 5: Anomaly Detection
     report += "## 5. Anomaly Detection\n\n"
 
     if ml_results:
+        for result in ml_results:
+            anomaly = result.get("anomaly_detection", {})
+
+            report += (
+                f"- **Anomaly Status:** "
+                f"{anomaly.get('anomaly_status', 'Not available')}\n"
+            )
+
+            report += (
+                f"- **Anomaly Detected:** "
+                f"{anomaly.get('anomaly_detected', 'Not available')}\n"
+            )
+
+            anomaly_score = anomaly.get("anomaly_score")
+
+            if anomaly_score is not None:
+                report += (
+                    f"- **Anomaly Score:** {anomaly_score}\n"
+                )
+
+            disclaimer = result.get("disclaimer")
+
+            if disclaimer:
+                report += f"\n> **Disclaimer:** {disclaimer}\n\n"
+
         report += (
-            "Anomaly detection results are included in the ML evidence "
-            "above. These results do not establish the physical condition "
-            "of the equipment.\n\n"
+            "These are model-based findings and do not establish "
+            "the physical condition of the equipment.\n\n"
         )
     else:
         report += "Anomaly detection was not performed.\n\n"
+
 
     # Section 6 and 7: Retrieved maintenance evidence
     report += "## 6. Relevant Maintenance Guidance\n\n"
